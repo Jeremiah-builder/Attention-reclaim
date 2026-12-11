@@ -1,12 +1,68 @@
 {
-  "updated": "2026-10-19",
+  "updated": "2026-12-11",
   "items": [
     {
-      "title": "Greece votes this week on under-15 social media ban",
-      "summary": "Greece's bill bars under-15s from social networks from January 2027, with platforms verifying age via privacy-preserving digital tokens. Plenary vote set for 22 October.",
-      "url": "https://www.euronews.com/2026/10/12/greeces-social-media-ban-for-under-15s-what-you-need-to-know",
-      "date": "2026-10-12",
-      "source": "Euronews"
+      "title": "Ofcom consults on guidance for under-16 social media rules",
+      "summary": "Ofcom has opened a consultation on draft guidance for services covered by the UK's new under-16 account rules, including how they judge scope and apply highly effective age checks. It closes on 27 January 2027.",
+      "url": "https://www.ofcom.org.uk/online-safety/protecting-children/consultation-guidance-for-social-media-services-on-new-duties-to-raise-the-user-age-to-16",
+      "date": "2026-12-10",
+      "source": "Ofcom"
+    },
+    {
+      "title": "Australia's eSafety issues first notice over under-16 rules",
+      "summary": "Australia's eSafety Commissioner issued TikTok an infringement notice totalling $364,000 for allegedly failing to comply with compulsory document notices in its under-16 compliance investigation. Inquiries into several major platforms continue.",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-issues-first-infringement-notice-for-alleged-failure-to-comply-with-new-social-media-minimum-age-evidence-gathering-powers",
+      "date": "2026-12-10",
+      "source": "eSafety Commissioner"
+    },
+    {
+      "title": "Australia, six months on: fewer under-16 accounts, use still common",
+      "summary": "eSafety's six-month snapshot finds 42.3% of surveyed 10–15-year-olds held an age-restricted social media account, down from 49.3% before the law, while many children still had ways to access the services.",
+      "url": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/six-months-on-snapshot",
+      "date": "2026-12-10",
+      "source": "eSafety Commissioner"
+    },
+    {
+      "title": "UK sets social media account age at 16 from May 2027",
+      "summary": "The UK government has laid regulations that, if Parliament approves, will require in-scope social media services to use highly effective age checks to stop under-16s holding accounts from 26 May 2027.",
+      "url": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
+      "date": "2026-12-08",
+      "source": "GOV.UK"
+    },
+    {
+      "title": "Irish children ask for safer feeds and more control",
+      "summary": "A Barnardos Ireland report finds 41% of young people surveyed had encountered content they wished they had not seen, and many want stronger protections, clearer information about feeds and more control over recommendations.",
+      "url": "https://barnardos.ie/news/barnardos-online-safety-consultation-2026/",
+      "date": "2026-12-08",
+      "source": "Barnardos Ireland"
+    },
+    {
+      "title": "Meta reports 1.5m under-16 accounts removed in Australia",
+      "summary": "Meta says it has removed more than 1.5 million under-16 Facebook and Instagram accounts in Australia since the age restrictions began, while noting the figures count accounts, not individual children.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+      "date": "2026-12-06",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Ireland's EU KIDS Act consultation ran until 14 December",
+      "summary": "The Department of Culture, Communications and Sport ran a public consultation on the proposed EU KIDS Act, which would require services used by under-18s to be safe by design. Submissions were open until 5pm on 14 December 2026.",
+      "url": "https://www.gov.ie/en/department-of-culture-communications-and-sport/press-releases/public-consultation-on-the-eu-kids-act-closing-date-14-december-2026/",
+      "date": "2026-12-04",
+      "source": "gov.ie"
+    },
+    {
+      "title": "Five East Meath and Louth schools back delaying smartphones",
+      "summary": "Parents' associations at five local primary schools have launched a campaign to support families in delaying smartphones, sending pledges to about 1,500 parents after a survey found broad support for waiting.",
+      "url": "https://www.meathchronicle.ie/2026/12/03/parents-connect-to-put-the-phones-on-hold-for-pupils/",
+      "date": "2026-12-03",
+      "source": "Meath Chronicle"
+    },
+    {
+      "title": "South African groups petition for under-16 social media ban",
+      "summary": "A coalition including Smartphone Free Childhood SA delivered an open letter to President Ramaphosa calling for a ban on social media for under-16s and smartphone-free zones in schools.",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-16-child-protection-organisations-urge-president-ramaphosa-to-ban-social-media-for-under-16s/",
+      "date": "2026-11-16",
+      "source": "Daily Maverick"
     },
     {
       "title": "40 attorneys general demand child protections in Character.AI sale",
@@ -16,8 +72,15 @@
       "source": "New York State Attorney General"
     },
     {
-      "title": "Turkey's under-15 social media ban takes effect 1 November",
-      "summary": "Newly published law requires platforms to verify ages and bars services with an \"addictive effect\" for older minors, joining a widening global push.",
+      "title": "Greece passes under-15 social media ban, from January 2027",
+      "summary": "Greece has passed a ban barring under-15s from social networks. It starts on 1 January 2027.",
+      "url": "https://www.euronews.com/2026/10/12/greeces-social-media-ban-for-under-15s-what-you-need-to-know",
+      "date": "2026-10-12",
+      "source": "Euronews"
+    },
+    {
+      "title": "Turkey's under-15 social media ban took effect on 1 November",
+      "summary": "The law requires platforms to verify ages and bars services with an \"addictive effect\" for older minors, joining a widening global push.",
       "url": "https://www.politico.eu/article/turkey-bans-social-media-for-kids-under-15/",
       "date": "2026-10-10",
       "source": "POLITICO Europe"
