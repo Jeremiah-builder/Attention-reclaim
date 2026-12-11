@@ -1,13 +1,29 @@
 {
-  "updated": "2026-10-28",
+  "updated": "2026-12-11",
   "items": [
     {
-      "type": "event",
-      "title": "Digital Citizenship Week at home",
-      "summary": "19–23 October: simple ways for families to join in.",
-      "url": "https://mindreclaim.org/digital-citizenship-week",
-      "date": "2026-10-19",
-      "source": "Mind Reclaim"
+      "type": "video",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "summary": "A short BBC explainer looks back at the first year of Australia's under-16 social media restrictions, as the UK prepares its own rules for May 2027.",
+      "url": "https://www.bbc.com/news/videos/c6x201w832edo",
+      "date": "2026-12-10",
+      "source": "BBC News"
+    },
+    {
+      "type": "video",
+      "title": "Mindless drivel or useful tool? UK pupils on social media",
+      "summary": "UK school pupils share their views after the under-16 social media restrictions were announced: some welcome them, others worry about losing contact with friends or want platforms made safer instead.",
+      "url": "https://www.bbc.com/news/videos/cm1742ewy0x0o",
+      "date": "2026-12-08",
+      "source": "BBC News"
+    },
+    {
+      "type": "video",
+      "title": "Jonathan Haidt on reclaiming childhood from smartphones",
+      "summary": "Meet the Press sits down with Jonathan Haidt on the fight to reclaim childhood from smartphones and social media, and on keeping phones out of children's hands until at least high school.",
+      "url": "https://www.nbcnews.com/meet-the-press/video/jonathan-haidt-says-kids-shouldn-t-have-smartphones-until-at-least-high-school-full-interview-274312261886",
+      "date": "2026-11-29",
+      "source": "NBC News Meet the Press"
     },
     {
       "type": "podcast",
@@ -100,7 +116,7 @@
     {
       "type": "conference",
       "title": "FOSI 2026 Annual Conference",
-      "summary": "Upcoming session on teens’ chatbot use, perceived risks and benefits, parental controls, and youth mental health.",
+      "summary": "Session on teens’ chatbot use, perceived risks and benefits, parental controls, and youth mental health.",
       "url": "https://fosi.org/event/fosi-2026-annual-conference/",
       "date": "2026-11-19",
       "source": "Family Online Safety Institute"
